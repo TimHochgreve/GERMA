@@ -1,4 +1,3 @@
-﻿using AutoMapper.Features;
 using GERMAG.DataModel.Database;
 using GERMAG.Shared;
 using System.Linq;
