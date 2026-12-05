@@ -78,7 +78,7 @@ For determining the expected annual heating work, data from "[Energymap](https:/
 
 ## Codebase
 
-The complete source code of GERMA is publicly available on GitHub at "[TimKroeger13/GERMA: Geothermal Energy Resource Mapping and Analysis](https://github.com/TimKroeger13/GERMA)" and is published under the MIT License. The schema of the required database tables is also documented in the repository. Currently, a live version of the GERMA application runs on internal servers of **GASAG Solution Plus** and is therefore not publicly accessible.
+The complete source code of GERMA is publicly available on GitHub at "[TimHochgreve/GERMA: Geothermal Energy Resource Mapping and Analysis](https://github.com/TimHochgreve/GERMA)" and is published under the MIT License. The schema of the required database tables is also documented in the repository. Currently, a live version of the GERMA application runs on internal servers of **GASAG Solution Plus** and is therefore not publicly accessible.
 
 <img  alt="image" src="https://github.com/user-attachments/assets/c7adb244-c059-4f80-be5e-8c334bdf462a" />
 <br>
@@ -107,7 +107,7 @@ The complete source code of GERMA is publicly available on GitHub at "[TimKroege
 
 ## License
 
-[MIT License](https://github.com/TimKroeger13/GERMA/tree/main?tab=MIT-1-ov-file)
+[MIT License](https://github.com/TimHochgreve/GERMA/tree/main?tab=MIT-1-ov-file)
 
 ---
 
