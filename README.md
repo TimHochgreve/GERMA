@@ -28,7 +28,7 @@ Underground garages are taken into account, as their locations are recorded in t
 
 ## Modeling of BHE Fields
 
-The determined usable areas are then used to model a theoretical borehole heat exchanger field (BHE field). For this purpose, an algorithm developed in the associated [master's thesis](https://tkroeger.com/websites/masterarbeit.pdf) for optimizing probe positions is applied to the respective areas [[3](#references)].
+The determined usable areas are then used to model a theoretical borehole heat exchanger field (BHE field). For this purpose, an algorithm developed in the associated [master's thesis](https://timhochgreve.com/websites/masterarbeit.pdf) for optimizing probe positions is applied to the respective areas [[3](#references)].
 
 The algorithm iteratively generates a **BHE field in the form of a multipolygon structure with the most compact area coverage possible**. This results in an orderly, technically feasible arrangement of borehole heat exchangers, on the basis of which the thermal extraction capacity can subsequently be determined.
 

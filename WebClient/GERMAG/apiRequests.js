@@ -1,14 +1,12 @@
 //GlobalURLPreLink
-const GlobalURLPreLink = "https://tkroeger.com:8443/api/report/";
-const GlobalURLVectorDataSteam = "https://tkroeger.com:8443/api/Geodatastream/";
-const GlobalURLConnection = "https://tkroeger.com:8443/api/Connection/";
+// API auf Port 8443 derselben Domain, ueber die GERMA aufgerufen wurde (timhochgreve.com oder bis 07/2027 tkroeger.com)
+const GlobalURLPreLink = `https://${location.hostname}:8443/api/report/`;
+const GlobalURLVectorDataSteam = `https://${location.hostname}:8443/api/Geodatastream/`;
+const GlobalURLConnection = `https://${location.hostname}:8443/api/Connection/`;
 //const GlobalURLPreLink = "https://localhost:9999/api/report/";
 //const GlobalURLVectorDataSteam = "https://localhost:9999/api/Geodatastream/";
 //const GlobalURLConnection = "https://localhost:9999/api/Connection/";
 
-//const GlobalURLPreLink = "https://tkroeger.com:8443/api/report/";
-//const GlobalURLVectorDataSteam = "https://tkroeger.com:8443/api/Geodatastream/";
-//const GlobalURLConnection = "https://tkroeger.com:8443/api/Connection/";
 
 async function GetRequest(XcorList, YcorList) {
     var Srid = 4326; //test

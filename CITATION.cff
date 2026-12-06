@@ -4,7 +4,8 @@ title: "GERMA"
 version: "1.0.0"
 date-released: 2026-02-12
 authors:
-  - family-names: "Kröger"
+  - family-names: "Hochgreve"
     given-names: "Tim"
+    alias: "Tim Kröger"
     affiliation: "Gasag Solution Plus"
   - name: "Urban Ground Heat project (FKZ: 03EN3066)."

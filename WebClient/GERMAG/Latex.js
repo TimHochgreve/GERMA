@@ -133,7 +133,7 @@ async function generateAndOpenPdf(latexCode, mapImageBuffer, logoImageBuffer,fil
   formData.append("GERMALogoText.png", new Blob([logoImageBuffer]), "GERMALogoText.png");
 
   try {
-    const response = await fetch("https://tkroeger.com/latexCompiler/compile", {
+    const response = await fetch("/latexCompiler/compile", {
       method: "POST",
       body: formData
     });
@@ -582,7 +582,7 @@ function GenerateLatexCode(collectetData,ReportFlag) {
 	\\hspace{0cm}
 	\\scriptsize
 	\\begin{tabular}{l}
-		https://tkroeger.com
+		https://timhochgreve.com
 	\\end{tabular}%
 }
 
